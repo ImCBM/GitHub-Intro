@@ -1,1 +1,1 @@
-print("Hemlo Zawarudo!")
+print("Hemlo Zawarudo! Ora Ora Ora")
